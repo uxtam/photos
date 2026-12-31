@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A test page for the photography site's Cloudflare R2 image delivery.">
+  <title>R2 Image Test — Tam Truong</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="r2-config.js" defer></script>
+  <script src="r2-test.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="index.html">tam truong<span class="wordmark-period">.</span></a>
+      <nav class="header-nav"><a href="index.html">Collections</a><a href="about.html">About</a></nav>
+    </header>
+    <main class="album-main">
+      <a class="back-link" href="index.html">← ALL COLLECTIONS</a>
+      <section class="album-heading">
+        <div><p class="eyebrow">CLOUDFLARE R2 CONNECTION TEST</p><h1>First photograph</h1><p class="album-subtitle">This image is being served from your R2 bucket.</p></div>
+      </section>
+      <figure class="r2-test-figure">
+        <div class="photo-matte"><img id="r2-test-image" alt="Photograph loaded from the Cloudflare R2 test folder"></div>
+        <figcaption id="r2-test-status" class="photo-caption">Connecting to R2…</figcaption>
+      </figure>
+      <p class="r2-test-path">Object: <code>test/IMG_7609.jpg</code></p>
+    </main>
+    <footer class="site-footer"><span>© <span id="year"></span> Tam Truong</span><span>Made slowly, looked at often.</span></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <meta name="description" content="Selected photographs by Tam Truong.">
+  <title>Collections — Tam Truong</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="r2-config.js" defer></script>
+  <script src="collections.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Tam Truong home">tam truong<span class="wordmark-period">.</span></a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Collections</a>
+        <a href="about.html">About</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z"/></svg>
+      </button>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">A PERSONAL PHOTOGRAPHIC ARCHIVE</p>
+          <h1>Collections</h1>
+        </div>
+        <div class="intro-aside">
+          <p>A collection of places, people, and passing moments.</p>
+          <div class="view-switch" role="group" aria-label="Collection layout">
+            <button type="button" data-columns="1" aria-label="One column" title="One column"><span class="layout-one"><i></i></span></button>
+            <button type="button" data-columns="2" aria-label="Two columns" title="Two columns"><span class="layout-two"><i></i><i></i></span></button>
+            <button type="button" data-columns="3" aria-label="Three columns" title="Three columns"><span class="layout-three"><i></i><i></i><i></i></span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="collection-list" id="collection-list" aria-label="Photo collections"></section>
+      <footer class="site-footer"><span>© <span id="year"></span> Tam Truong</span><span>Made slowly, looked at often.</span></footer>
+    </main>
+  </div>
+</body>
+</html>
