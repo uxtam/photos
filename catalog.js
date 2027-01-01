@@ -24,7 +24,10 @@ window.PHOTO_COLLECTIONS_READY = (async () => {
         typeof photo === 'string' ? { url: window.r2PhotoUrl(photo) } : {
           url: window.r2PhotoUrl(photo.path || ''),
           focalLength: photo.focalLength || '', aperture: photo.aperture || '',
-          shutterSpeed: photo.shutterSpeed || '', iso: photo.iso || ''
+          shutterSpeed: photo.shutterSpeed || '', iso: photo.iso || '',
+          camera: photo.camera || '', lens: photo.lens || '',
+          dateTaken: photo.dateTaken || '', exposureCompensation: photo.exposureCompensation || '',
+          whiteBalance: photo.whiteBalance || '', meteringMode: photo.meteringMode || ''
         }
       ) : []
     }));
