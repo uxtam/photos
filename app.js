@@ -18,11 +18,11 @@
     if (!list) return;
     list.dataset.columns = String(n);
     switchButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.columns === String(n))));
-    localStorage.setItem('tt-columns', String(n));
+    localStorage.setItem('tt-columns-v2', String(n));
   };
   if (list && switchButtons.length) {
     switchButtons.forEach(button => button.addEventListener('click', () => setColumns(button.dataset.columns)));
-    setColumns(localStorage.getItem('tt-columns') || '1');
+    setColumns(localStorage.getItem('tt-columns-v2') || '2');
   }
 
   if (list) {
